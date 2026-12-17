@@ -3,6 +3,34 @@
 All notable changes will be documented here, using the [Keep A Changelog](https://keepachangelog.com/en/1.0.0/) formalism,
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 
+## [0.8.0](https://github.com/LECOQQ/qbit-ops/compare/v0.7.2...v0.8.0) (2026-12-17)
+
+
+### Features
+
+* **cli:** name the repository after a successful init ([1f6d001](https://github.com/LECOQQ/qbit-ops/commit/1f6d001d6037c8155dbfe524f5979b405e92210f))
+
+
+### Bug Fixes
+
+* **cli:** cache empty live completion results ([378efd6](https://github.com/LECOQQ/qbit-ops/commit/378efd6a71185835efc2b2a6e8b125dc5ffcd1e3))
+* **cli:** keep piped errors on one line instead of wrapping at 80 columns ([93ce4e1](https://github.com/LECOQQ/qbit-ops/commit/93ce4e1e289c10fd5f0bce798142955ce9490dca))
+* recognize forced metadata downloads ([1ec1a74](https://github.com/LECOQQ/qbit-ops/commit/1ec1a742c4e456bd439af9486b97d33d19f3a231))
+* **sast:** leave nosemgrep-suppressed findings out of the SARIF ([c52ff9a](https://github.com/LECOQQ/qbit-ops/commit/c52ff9a3b385040451415ea8491762af600098b9))
+
+
+### Documentation
+
+* add a French README with a language switch ([09c85c4](https://github.com/LECOQQ/qbit-ops/commit/09c85c45a0b0f66b0f92a211ac0fe34310c02a82))
+* add the docs index, contribution rules and tag-based publishing ([ec5e016](https://github.com/LECOQQ/qbit-ops/commit/ec5e016b1be468c8b5deb6836f9beaf1532a4717))
+* **contributing:** look for people, not pull request pipelines ([6d02b08](https://github.com/LECOQQ/qbit-ops/commit/6d02b086059c69f801e9f1e9886e32ae665badf5))
+* **contributing:** start first contributions with a small issue ([38d668e](https://github.com/LECOQQ/qbit-ops/commit/38d668e55f613722562235d46f9a035c0374225a))
+* **contributing:** wait for the assignment before a pull request ([ccec199](https://github.com/LECOQQ/qbit-ops/commit/ccec1997c7290047b0438ddf8fcfbdde7b69b8b7))
+* describe the issue format and welcome agent pull requests ([4d35dff](https://github.com/LECOQQ/qbit-ops/commit/4d35dffa3d223ffe136586c31d74b095f61c6b7e))
+* **issues:** define good first issue by the approach in the issue ([79380d4](https://github.com/LECOQQ/qbit-ops/commit/79380d43abf5a282e5039b279e1be87076bd4a45))
+* point the scan sections to security.yml ([1497285](https://github.com/LECOQQ/qbit-ops/commit/14972856d3a1e3f1f167254927844ba54efa292a))
+* retry a failed publication by re-running its failed jobs ([5f8a926](https://github.com/LECOQQ/qbit-ops/commit/5f8a9266f8b903da20b0c020a131d1e8baafe130))
+
 ## [0.7.2](https://github.com/LECOQQ/qbit-ops/compare/v0.7.1...v0.7.2) (2026-12-07)
 
 
